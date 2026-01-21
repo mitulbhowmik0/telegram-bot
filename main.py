@@ -9,15 +9,15 @@ bot = telebot.TeleBot(TOKEN)
 
 # ================= DATA =================
 GAME_PRICES = {
-    "carrom": {"3": 320, "10": 600, "30": 1200},
+    "carrom": {"3": 220, "10": 550, "30": 900},
     "soccer": {"3": 280, "10": 550, "30": 1100},
     "8bp": {"3": 480, "10": 1150, "30": 2600}
 }
 
 STOCK = {
-    "carrom_3": 1, "carrom_10": 0, "carrom_30": 0,
-    "soccer_3": 0, "soccer_10": 0, "soccer_30": 0,
-    "8bp_3": 0, "8bp_10": 0, "8bp_30": 0
+    "carrom_3": 10, "carrom_10": 5, "carrom_30": 3,
+    "soccer_3": 20, "soccer_10": 15, "soccer_30": 10,
+    "8bp_3": 10, "8bp_10": 8, "8bp_30": 5
 }
 
 USERS = {}
